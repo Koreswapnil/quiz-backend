@@ -4,7 +4,7 @@ import { quizSet } from './data/quizSet.js';
 import QuizSet from './models/quizSet.js';
 import { connectDB } from './config/dbConnect.js';
 
-dotenv.config({ path: 'backend/config/config.env' });
+dotenv.config({ path: './config/config.env' });
 connectDB();
 
 const importData = async () => {
